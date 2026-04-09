@@ -1,0 +1,50 @@
+# Dependencias
+node_modules/
+package-lock.json
+yarn.lock
+
+# Archivos optimizados (generados automáticamente)
+imgs/optimized/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Backups
+*.backup
+*.bak
+*.old
+
+# Testing
+coverage/
+.nyc_output/
+
+# Build outputs (si usas algún preprocesador)
+dist/
+build/
+
+# Netlify
+.netlify/
+
+# Archivos temporales de optimización
+*.tmp
+temp/

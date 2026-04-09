@@ -1,0 +1,22 @@
+{
+  "name": "by-paloma-castro-landing",
+  "version": "1.0.0",
+  "description": "Landing page premium para By Paloma Castro - Lifting de Pestañas",
+  "scripts": {
+    "optimize": "node optimize-images.js",
+    "dev": "echo Abriendo en navegador... && start index.html",
+    "serve": "npx http-server -p 3000 -o"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.0"
+  },
+  "keywords": [
+    "landing-page",
+    "lash-lifting",
+    "beauty",
+    "temuco"
+  ],
+  "author": "By Paloma Castro",
+  "license": "UNLICENSED",
+  "private": true
+}

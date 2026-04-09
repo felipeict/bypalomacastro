@@ -1,0 +1,1195 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Lifting de pestañas en Temuco. Resultados naturales y personalizados por Paloma Castro. 3 años de experiencia. Realza tu mirada."
+    />
+    <meta name="theme-color" content="#1A1A1A" />
+
+    <!-- Preconnects para optimización -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://www.tuu.cl" />
+
+    <!-- Fuentes -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Critical CSS Inline -->
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        color: #fefdfb;
+        background: #1a1a1a;
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+      img {
+        max-width: 100%;
+        display: block;
+      }
+      .hero {
+        height: 100vh;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      }
+      .hero video,
+      .hero img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+      }
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(26, 26, 26, 0.05) 0%,
+          rgba(26, 26, 26, 0.25) 30%,
+          rgba(26, 26, 26, 0.55) 70%,
+          rgba(26, 26, 26, 0.75) 100%
+        );
+        z-index: 2;
+      }
+      .hero-content {
+        position: relative;
+        z-index: 3;
+        text-align: center;
+        color: #fefdfb;
+        padding: 2rem;
+        max-width: 650px;
+        margin: 0 auto;
+      }
+      .cta-primary {
+        background: #d4af77;
+        color: #1a1a1a;
+        padding: 1.2rem 3.2rem;
+        border: none;
+        border-radius: 32px;
+        font-weight: 600;
+        font-size: 1.05rem;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow:
+          0 4px 20px rgba(212, 175, 119, 0.35),
+          0 1px 4px rgba(212, 175, 119, 0.2);
+        min-height: 56px;
+      }
+      .cta-primary:hover {
+        background: #e8d5b7;
+        transform: scale(1.03) translateY(-1px);
+        box-shadow:
+          0 6px 28px rgba(212, 175, 119, 0.45),
+          0 2px 8px rgba(212, 175, 119, 0.25);
+      }
+    </style>
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <title>By Paloma Castro - Lifting de Pestañas en Temuco</title>
+
+    <!-- Structured Data para SEO Local -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "By Paloma Castro",
+        "description": "Lifting de pestañas y perfilado de cejas en Temuco",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Temuco",
+          "addressCountry": "CL"
+        },
+        "priceRange": "$25.000 - $30.000",
+        "telephone": "+56940400424"
+      }
+    </script>
+  </head>
+  <body>
+    <!-- HEADER PROFESIONAL -->
+    <header class="header" id="header">
+      <div class="header-container">
+        <!-- Logo/Marca -->
+        <a href="#inicio" class="header-brand">
+          <img src="imgs/logo.jpeg" alt="Logo" class="header-logo" />
+          <span class="header-name">By Paloma Castro</span>
+        </a>
+
+        <!-- Navegación Desktop -->
+        <nav class="nav-desktop" id="navDesktop">
+          <a href="#resultados" class="nav-link">Resultados</a>
+          <a href="#servicios" class="nav-link">Servicios</a>
+          <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+          <a href="#ubicacion" class="nav-link">Ubicación</a>
+        </nav>
+
+        <!-- CTA Desktop -->
+        <a
+          href="https://www.tuu.cl/bypalomacastro"
+          class="header-cta"
+          target="_blank"
+          rel="noopener"
+        >
+          Agendar
+        </a>
+
+        <!-- Menu Mobile Toggle -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Navegación Mobile -->
+      <nav class="nav-mobile" id="navMobile">
+        <a href="#resultados" class="nav-link-mobile">Resultados</a>
+        <a href="#servicios" class="nav-link-mobile">Servicios</a>
+        <a href="#sobre-mi" class="nav-link-mobile">Sobre mí</a>
+        <a href="#ubicacion" class="nav-link-mobile">Ubicación</a>
+        <a
+          href="https://www.tuu.cl/bypalomacastro"
+          class="nav-link-mobile cta-mobile-nav"
+          target="_blank"
+          rel="noopener"
+        >
+          Agendar ahora
+        </a>
+      </nav>
+    </header>
+
+    <!-- STICKY CTA MOBILE -->
+    <a
+      href="https://www.tuu.cl/bypalomacastro"
+      class="sticky-cta-mobile"
+      target="_blank"
+      rel="noopener"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+        />
+      </svg>
+      <span>Reservar Cita</span>
+    </a>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+      <!-- Video de fondo -->
+      <video
+        class="hero-bg"
+        autoplay
+        muted
+        loop
+        playsinline
+        poster="imgs/servicio2.jpeg"
+      >
+        <source src="video/Hero video.mp4" type="video/mp4" />
+        <!-- Fallback: imagen si el video no carga -->
+        Su navegador no soporta video.
+      </video>
+
+      <!-- Contenido centrado -->
+      <div class="hero-content">
+        <h1 class="hero-headline">
+          Realza tu mirada con un
+          <span class="highlight">lifting de pestañas natural</span>
+        </h1>
+
+        <p class="hero-subheadline">
+          Resultados personalizados, saludables y duraderos sin extensiones
+        </p>
+
+        <p class="hero-trust">✨ +3 años de experiencia</p>
+
+        <p class="hero-location">📍 Temuco · Atención personalizada</p>
+
+        <div class="hero-ctas">
+          <a
+            href="https://www.tuu.cl/bypalomacastro"
+            class="cta-primary hero-cta-main"
+            target="_blank"
+            rel="noopener"
+          >
+            <span>Agendar ahora</span>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+
+          <a href="#resultados" class="cta-secondary-hero"> Ver resultados </a>
+        </div>
+      </div>
+
+      <!-- Scroll hint -->
+      <div class="hero-scroll-hint">
+        <span>Desliza para ver más</span>
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path d="M12 5v14M5 12l7 7 7-7" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- RESULTADOS (ANTES/DESPUÉS) -->
+    <section class="section-results" id="resultados">
+      <div class="container">
+        <h2 class="section-title">Resultados reales</h2>
+        <p class="section-subtitle">
+          Cada lifting es personalizado según tu mirada
+        </p>
+
+        <!-- Hint de scroll horizontal (solo mobile) -->
+        <p class="scroll-hint">← Desliza para ver más →</p>
+
+        <!-- Slider Before/After -->
+        <div class="results-slider">
+          <!-- Comparación 1 -->
+          <div class="comparison-item">
+            <div class="comparison-container">
+              <div class="comparison-image-wrapper">
+                <img
+                  data-src="imgs/servicio3.jpeg"
+                  alt="Resultado lifting"
+                  class="comparison-after lazy"
+                />
+                <img
+                  data-src="imgs/servicio3.jpeg"
+                  alt="Antes del lifting"
+                  class="comparison-before lazy"
+                  style="filter: grayscale(30%) brightness(0.85)"
+                />
+                <div class="comparison-slider-line">
+                  <div class="comparison-slider-handle">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                      <circle
+                        cx="20"
+                        cy="20"
+                        r="18"
+                        fill="white"
+                        stroke="#D4AF77"
+                        stroke-width="2"
+                      />
+                      <path d="M14 20L18 16V24L14 20Z" fill="#1A1A1A" />
+                      <path d="M26 20L22 24V16L26 20Z" fill="#1A1A1A" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div class="comparison-labels">
+                <span class="label-before">Antes</span>
+                <span class="label-after">Después</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Comparación 2 -->
+          <div class="comparison-item">
+            <div class="comparison-container">
+              <div class="comparison-image-wrapper">
+                <img
+                  data-src="imgs/servicio2.jpeg"
+                  alt="Resultado lifting"
+                  class="comparison-after lazy"
+                />
+                <img
+                  data-src="imgs/servicio2.jpeg"
+                  alt="Antes del lifting"
+                  class="comparison-before lazy"
+                  style="filter: grayscale(30%) brightness(0.85)"
+                />
+                <div class="comparison-slider-line">
+                  <div class="comparison-slider-handle">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                      <circle
+                        cx="20"
+                        cy="20"
+                        r="18"
+                        fill="white"
+                        stroke="#D4AF77"
+                        stroke-width="2"
+                      />
+                      <path d="M14 20L18 16V24L14 20Z" fill="#1A1A1A" />
+                      <path d="M26 20L22 24V16L26 20Z" fill="#1A1A1A" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div class="comparison-labels">
+                <span class="label-before">Antes</span>
+                <span class="label-after">Después</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Comparación 3 -->
+          <div class="comparison-item">
+            <div class="comparison-container">
+              <div class="comparison-image-wrapper">
+                <img
+                  data-src="imgs/servicio1.jpeg"
+                  alt="Resultado lifting"
+                  class="comparison-after lazy"
+                />
+                <img
+                  data-src="imgs/servicio1.jpeg"
+                  alt="Antes del lifting"
+                  class="comparison-before lazy"
+                  style="filter: grayscale(30%) brightness(0.85)"
+                />
+                <div class="comparison-slider-line">
+                  <div class="comparison-slider-handle">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                      <circle
+                        cx="20"
+                        cy="20"
+                        r="18"
+                        fill="white"
+                        stroke="#D4AF77"
+                        stroke-width="2"
+                      />
+                      <path d="M14 20L18 16V24L14 20Z" fill="#1A1A1A" />
+                      <path d="M26 20L22 24V16L26 20Z" fill="#1A1A1A" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <div class="comparison-labels">
+                <span class="label-before">Antes</span>
+                <span class="label-after">Después</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA después de la galería -->
+        <div class="results-cta">
+          <a
+            href="https://www.tuu.cl/bypalomacastro"
+            class="cta-primary large"
+            target="_blank"
+            rel="noopener"
+          >
+            Agendar Ahora
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIFERENCIADORES -->
+    <section class="section-benefits">
+      <div class="container">
+        <h2 class="section-title">Un lifting pensado para tu mirada</h2>
+        <p class="section-subtitle-centered">
+          Cada servicio es único, porque cada mirada lo es
+        </p>
+
+        <!-- Tabs Navigation -->
+        <div class="benefits-tabs">
+          <button class="benefit-tab active" data-tab="design">
+            Diseño personalizado
+          </button>
+          <button class="benefit-tab" data-tab="care">
+            Cuidado y nutrición
+          </button>
+          <button class="benefit-tab" data-tab="results">
+            Resultados duraderos
+          </button>
+        </div>
+
+        <!-- Tab Content -->
+        <div class="benefits-content">
+          <!-- Tab 1: Diseño -->
+          <div class="benefit-panel active" data-panel="design">
+            <div class="benefit-icon-wrapper">
+              <svg
+                width="50"
+                height="50"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path
+                  d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2z"
+                />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <h3 class="benefit-title">Diseño personalizado</h3>
+            <p class="benefit-text">
+              Cada lifting se adapta a la forma de tu ojo y tipo de pestaña,
+              logrando un resultado natural y armónico.
+            </p>
+          </div>
+
+          <!-- Tab 2: Cuidado -->
+          <div class="benefit-panel" data-panel="care">
+            <div class="benefit-icon-wrapper">
+              <svg
+                width="50"
+                height="50"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                />
+              </svg>
+            </div>
+            <h3 class="benefit-title">Cuidado y nutrición</h3>
+            <p class="benefit-text">
+              Trabajo con productos que hidratan y protegen la pestaña durante
+              todo el proceso.
+            </p>
+          </div>
+
+          <!-- Tab 3: Resultados -->
+          <div class="benefit-panel" data-panel="results">
+            <div class="benefit-icon-wrapper">
+              <svg
+                width="50"
+                height="50"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <h3 class="benefit-title">Resultados duraderos</h3>
+            <p class="benefit-text">
+              Disfruta una mirada definida por semanas sin necesidad de
+              extensiones.
+            </p>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="benefits-cta">
+          <p class="benefits-cta-text">¿Lista para tu lifting personalizado?</p>
+          <a
+            href="https://www.tuu.cl/bypalomacastro"
+            class="cta-primary"
+            target="_blank"
+            rel="noopener"
+          >
+            <span>Agendar ahora</span>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE PALOMA - DISEÑO EDITORIAL -->
+    <section class="section-about" id="sobre-mi">
+      <div class="about-editorial">
+        <!-- Imagen de fondo -->
+        <img
+          data-src="imgs/Paloma.jpeg"
+          alt="Paloma Castro"
+          class="about-bg-image lazy"
+        />
+
+        <!-- Overlay gradient -->
+        <div class="about-overlay"></div>
+
+        <!-- Contenido superpuesto -->
+        <div class="about-content-overlay">
+          <div class="about-text-card">
+            <h2 class="about-editorial-title">
+              <strong>Realza tu mirada </strong> con un servicio personalizado
+            </h2>
+            <p class="about-editorial-text">
+              Cada tratamiento se adapta a tu mirada, tipo de pestaña y
+              resultado que buscas. Trabajo con productos premium que nutren y
+              cuidan tus pestañas, logrando un resultado natural, saludable y
+              duradero.
+            </p>
+
+            <!-- <button class="btn-know-more" id="btnKnowMore">
+              Conocer más sobre mí
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M6 4l4 4-4 4" />
+              </svg>
+            </button> -->
+
+            <!-- <div class="about-badges-minimal">
+              <span class="badge-minimal">Experiencia</span>
+              <span class="badge-minimal">Personalizado</span>
+              <span class="badge-minimal">Premium</span>
+            </div> -->
+            <a
+              href="https://www.tuu.cl/bypalomacastro"
+              class="cta-about"
+              target="_blank"
+              rel="noopener"
+            >
+              Agendar Ahora
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal Información Profesional -->
+    <div class="modal-overlay" id="modalAbout">
+      <div class="modal-card">
+        <button class="modal-close" id="btnCloseModal" aria-label="Cerrar">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+
+        <div class="modal-content">
+          <h3 class="modal-title">Sobre mí</h3>
+
+          <div class="modal-text">
+            <p>
+              Soy especialista en lifting de pestañas con
+              <strong>más de 3 años de experiencia</strong>.
+            </p>
+            <p>
+              Mi enfoque es completamente personalizado: cada servicio se adapta
+              a la forma de tu ojo, tipo de pestaña y resultado que buscas.
+            </p>
+            <p>
+              Trabajo con productos de alta calidad y protocolos que priorizan
+              la salud de la pestaña, combinando estética con cuidado real.
+            </p>
+            <p>
+              Más que un servicio, quiero que vivas un momento para ti: un
+              espacio donde puedas relajarte, sentirte cómoda y salir
+              sintiéndote aún mejor 🤍
+            </p>
+          </div>
+
+          <a
+            href="https://www.tuu.cl/bypalomacastro"
+            class="cta-primary modal-cta"
+            target="_blank"
+            rel="noopener"
+          >
+            <span>Agendar ahora</span>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICIOS -->
+    <section class="section-services" id="servicios">
+      <div class="container">
+        <h2 class="section-title">Servicios</h2>
+        <p class="section-subtitle">Elige el tratamiento ideal para ti</p>
+
+        <!-- Servicios principales -->
+        <div class="services-carousel">
+          <!-- LIFTING COREANO (DESTACADO) -->
+          <div class="service-card featured service-flip">
+            <div class="service-flip-inner">
+              <!-- Frente -->
+              <div class="service-flip-front">
+                <div class="service-badge">⭐ Más Popular</div>
+                <h3 class="service-title">Lifting Coreano</h3>
+                <p class="service-tagline">
+                  Técnica avanzada con mayor nutrición
+                </p>
+                <ul class="service-features">
+                  <li>✓ Nutrición profunda</li>
+                  <li>✓ Curvatura duradera</li>
+                  <li>✓ Resultado natural</li>
+                </ul>
+                <div class="service-pricing">
+                  <div class="price-info">
+                    <span class="service-price">$30.000</span>
+                    <span class="service-duration">90 min</span>
+                  </div>
+                </div>
+                <a
+                  href="https://www.tuu.cl/bypalomacastro/bypalomacastro/s/603e58a2-68f4-41b4-aa0e-8a612d9b0354"
+                  class="cta-service"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Agendar
+                </a>
+                <button class="cta-more-info">Más información</button>
+              </div>
+              <!-- Reverso -->
+              <div class="service-flip-back">
+                <h3 class="service-title">Lifting Coreano</h3>
+                <div class="service-badge">⭐ Más Popular</div>
+                <div class="service-detail-text">
+                  <b>Técnica coreana premium</b> con línea Lash Clinic.
+                  Múltiples etapas de hidratación, preparación y restauración
+                  que cuidan la fibra durante todo el proceso.<br /><br />
+                  A diferencia del lifting tradicional, aquí se nutre y protege
+                  la pestaña desde el procedimiento.<br /><br />
+                  <b>El protocolo más completo de mis servicios.</b>
+                </div>
+                <button class="cta-more-info">Volver</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- LIFTING NUTRITIVO -->
+          <div class="service-card service-flip">
+            <div class="service-flip-inner">
+              <!-- Frente -->
+              <div class="service-flip-front">
+                <h3 class="service-title">Lifting Nutritivo</h3>
+                <p class="service-tagline">
+                  Curvatura definida con hidratación
+                </p>
+                <ul class="service-features">
+                  <li>✓ Curvatura natural</li>
+                  <li>✓ Hidratación con botox</li>
+                  <li>✓ Ideal para pestañas sanas</li>
+                </ul>
+                <div class="service-pricing">
+                  <div class="price-info">
+                    <span class="service-price">$25.000</span>
+                    <span class="service-duration">75 min</span>
+                  </div>
+                </div>
+                <a
+                  href="https://www.tuu.cl/bypalomacastro/bypalomacastro/s/5ad3cf3c-af01-4667-ac52-254572b7e623"
+                  class="cta-service"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Agendar
+                </a>
+                <button class="cta-more-info">Más información</button>
+              </div>
+              <!-- Reverso -->
+              <div class="service-flip-back">
+                <h3 class="service-title">Lifting Nutritivo</h3>
+                <div class="service-detail-text">
+                  Lifting enfocado en <b>curvatura definida</b> con línea
+                  Dlux.<br /><br />
+                  Incorpora hidratación con botox y queratina para mejorar la
+                  condición de la pestaña durante el servicio.<br /><br />
+                  Excelente resultado de elevación con cuidado nutritivo.
+                </div>
+                <button class="cta-more-info">Volver</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- LIFTING CORRECTIVO -->
+          <div class="service-card service-flip">
+            <div class="service-flip-inner">
+              <!-- Frente -->
+              <div class="service-flip-front">
+                <h3 class="service-title">Lifting Correctivo</h3>
+                <p class="service-tagline">Técnica reversa especializada</p>
+                <ul class="service-features">
+                  <li>✓ Corrige curvaturas incorrectas</li>
+                  <li>✓ Restaura hidratación</li>
+                  <li>✓ Evaluación previa incluida</li>
+                </ul>
+                <div class="service-pricing">
+                  <div class="price-info">
+                    <span class="service-price">$25.000</span>
+                    <span class="service-duration">75 min</span>
+                  </div>
+                </div>
+                <a
+                  href="https://www.tuu.cl/bypalomacastro"
+                  class="cta-service"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Consultar
+                </a>
+                <button class="cta-more-info">Más información</button>
+              </div>
+              <!-- Reverso -->
+              <div class="service-flip-back">
+                <h3 class="service-title">Lifting Correctivo</h3>
+                <div class="service-detail-text">
+                  Revierte resultados inadecuados mediante
+                  <b>técnica reversa especializada</b>.<br /><br />
+                  Evaluamos la estructura de tu pestaña para devolver
+                  hidratación y mejorar su forma. Ideal para curvaturas
+                  incorrectas.<br /><br />
+                  <b>Requiere evaluación previa.</b>
+                </div>
+                <button class="cta-more-info">Volver</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Packs recomendados -->
+        <div class="packs-section">
+          <h3 class="packs-title">Packs recomendados</h3>
+          <div class="packs-grid">
+            <!-- PACK CEJAS -->
+            <div class="service-card pack-card">
+              <div class="service-badge pack-badge">💎 Pack Premium</div>
+              <h3 class="service-title">Lifting + Perfilado de Cejas</h3>
+              <p class="service-tagline">Mirada completa y armoniosa</p>
+              <ul class="service-features">
+                <li>✓ Lifting completo incluido</li>
+                <li>✓ Diseño personalizado de cejas</li>
+                <li>✓ Resultado integral y profesional</li>
+              </ul>
+              <div class="service-pricing">
+                <div class="price-info">
+                  <span class="service-price">Consultar</span>
+                  <span class="service-duration">120 min</span>
+                </div>
+              </div>
+              <a
+                href="https://www.tuu.cl/bypalomacastro"
+                class="cta-service"
+                target="_blank"
+                rel="noopener"
+              >
+                Consultar Pack
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA Final -->
+        <!-- <div class="services-cta">
+          <p class="cta-text">¿Lista para agendar tu tratamiento?</p>
+          <a
+            href="https://wa.me/56940400424?text=Hola!%20Quiero%20agendar%20un%20servicio%20✨"
+            class="cta-primary"
+            target="_blank"
+            rel="noopener"
+          >
+            Agendar ahora
+          </a>
+        </div> -->
+      </div>
+    </section>
+
+    <section class="section-cta-final">
+      <div class="container">
+        <h2 class="cta-final-title">¿Lista para realzar tu mirada?</h2>
+        <p class="cta-final-text">
+          Agenda tu cita y descubre la diferencia de un lifting personalizado
+        </p>
+        <a
+          href="https://www.tuu.cl/bypalomacastro"
+          class="cta-primary large"
+          target="_blank"
+          rel="noopener"
+        >
+          Agendar mi cita ahora
+        </a>
+        <p class="cta-final-note">
+          Cupos limitados por semana · Reserva online 24/7
+        </p>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="section-testimonials">
+      <div class="container">
+        <h2 class="section-title">Lo que dicen mis clientas</h2>
+
+        <div class="testimonials-container">
+          <div class="testimonial-card active">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p class="testimonial-text">
+              "Nunca había quedado tan conforme con un lifting. Paloma entiende
+              perfectamente lo que buscas y el resultado es increíble. Mis
+              pestañas lucen naturales pero súper levantadas."
+            </p>
+            <p class="testimonial-author">— María José, Temuco</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p class="testimonial-text">
+              "El mejor lifting que me han hecho. Se nota el profesionalismo y
+              los productos que usa son de calidad. Además súper limpio todo y
+              ella es muy acogedora."
+            </p>
+            <p class="testimonial-author">— Catalina R.</p>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+            <p class="testimonial-text">
+              "Llevo 2 años haciéndome el lifting con Paloma y no cambio más.
+              Siempre queda perfecto y mis pestañas están más sanas que nunca."
+            </p>
+            <p class="testimonial-author">— Javiera L.</p>
+          </div>
+        </div>
+
+        <div class="testimonial-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-faq">
+      <div class="container">
+        <h2 class="section-title">Preguntas frecuentes</h2>
+
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-question">
+              ¿Cuánto dura el resultado del lifting?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                El lifting de pestañas tiene una duración de
+                <strong>8 a 10 semanas</strong>, dependiendo del ciclo natural
+                de renovación de tus pestañas. El resultado es progresivo, ya
+                que las pestañas se van renovando naturalmente.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              ¿El procedimiento es doloroso?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                <strong>No, es completamente indoloro.</strong> El lifting es un
+                procedimiento relajante. Estarás acostada con los ojos cerrados
+                durante todo el proceso. Muchas clientas incluso se quedan
+                dormidas.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              ¿Qué cuidados debo tener después?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Las primeras <strong>24 horas son cruciales</strong>: no mojar
+                las pestañas, evitar vapor, sauna o ejercicio intenso. Después
+                de ese período, puedes hacer vida normal. Te entregaré todas las
+                indicaciones detalladas al finalizar.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              ¿Puedo usar máscara después del lifting?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Sí, pero <strong>no lo necesitarás</strong>. El lifting ya
+                realza tus pestañas. Si decides usarla, espera 48 horas y usa
+                fórmulas suaves (sin waterproof). La idea es que aproveches la
+                libertad de no necesitar maquillaje.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              ¿El lifting daña las pestañas?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                <strong>No, al contrario.</strong> Trabajo con productos que
+                incluyen nutrición, hidratación con botox y queratina. El
+                procedimiento está diseñado para cuidar la fibra capilar. Tus
+                pestañas estarán más saludables.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              ¿Cuánto tiempo dura la sesión?
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Depende del servicio: <strong>75-90 minutos</strong> para
+                lifting completo. El Lifting Coreano toma más tiempo porque
+                incluye más etapas de nutrición, pero vale cada minuto.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN -->
+    <section class="section-location" id="ubicacion">
+      <div class="container">
+        <h2 class="section-title">Ubicación</h2>
+
+        <!-- Dirección Principal (destacada) -->
+        <div class="location-address-main">
+          <div class="address-icon">📍</div>
+          <div class="address-content">
+            <h3 class="address-title">Hochstetter 560, Oficina 507</h3>
+            <p class="address-city">Temuco</p>
+            <p class="address-note">
+              La dirección exacta se comparte al confirmar la reserva
+            </p>
+          </div>
+        </div>
+
+        <!-- Botón Google Maps -->
+        <a
+          href="https://www.google.com/maps/@-38.7345377,-72.6138717,3a,75y,305.45h,90t/data=!3m7!1e1!3m5!1sg2f1XPl4lyeHl4LmrzKFtQ!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3Dg2f1XPl4lyeHl4LmrzKFtQ%26yaw%3D305.45!7i16384!8i8192?entry=ttu&g_ep=EgoyMDI2MDQwNS4wIKXMDSoASAFQAw%3D%3D"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-maps"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          Ver en Google Maps
+        </a>
+
+        <!-- Grid de información -->
+        <div class="location-details-grid">
+          <!-- Horarios -->
+          <div class="detail-card">
+            <div class="detail-header">
+              <span class="detail-icon">🕒</span>
+              <h3>Horarios</h3>
+            </div>
+            <div class="detail-content">
+              <div class="schedule-row">
+                <span class="schedule-day">Lunes a Viernes:</span>
+                <span class="schedule-time">10:00 – 19:00</span>
+              </div>
+              <div class="schedule-row">
+                <span class="schedule-day">Sábado:</span>
+                <span class="schedule-time">10:00 – 14:00</span>
+              </div>
+              <p class="detail-note">Atención con reserva previa</p>
+            </div>
+          </div>
+
+          <!-- Contacto -->
+          <div class="detail-card">
+            <div class="detail-header">
+              <span class="detail-icon">📱</span>
+              <h3>Contacto</h3>
+            </div>
+            <div class="detail-content">
+              <!-- Contacto y Reservas -->
+              <div class="contact-whatsapp">
+                <p class="contact-label">Reservas Online</p>
+                <p class="contact-value">Disponible 24/7</p>
+                <a
+                  href="https://www.tuu.cl/bypalomacastro"
+                  class="btn-whatsapp"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                    />
+                  </svg>
+                  Reservar Cita
+                </a>
+              </div>
+
+              <!-- Instagram (secundario) -->
+              <div class="contact-instagram">
+                <p class="contact-label">Instagram</p>
+                <a
+                  href="https://instagram.com/by.palomacastro"
+                  target="_blank"
+                  rel="noopener"
+                  class="contact-link"
+                >
+                  @by.palomacastro
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <img
+              src="imgs/logo.jpeg"
+              alt="By Paloma Castro"
+              class="footer-logo"
+            />
+            <p class="footer-tagline">Realza tu mirada</p>
+          </div>
+
+          <div class="footer-links">
+            <h4>Navegación</h4>
+            <a href="#inicio">Inicio</a>
+            <a href="#resultados">Resultados</a>
+            <a href="#servicios">Servicios</a>
+          </div>
+
+          <div class="footer-social">
+            <h4>Sígueme</h4>
+            <div class="social-icons">
+              <a
+                href="https://instagram.com/bypalomacastro"
+                target="_blank"
+                rel="noopener"
+                aria-label="Instagram"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.tuu.cl/bypalomacastro"
+                target="_blank"
+                rel="noopener"
+                aria-label="Reservar Cita"
+              >
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 By Paloma Castro. Todos los derechos reservados.</p>
+          <p class="footer-credits">
+            Temuco, Chile · Lifting de Pestañas Premium
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@17.8.5/dist/lazyload.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

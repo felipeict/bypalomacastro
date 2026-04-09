@@ -1,0 +1,62 @@
+# Netlify Configuration
+# Deploy optimizado para By Paloma Castro Landing Page
+
+# Build settings (no build needed - static HTML)
+[build]
+  publish = "."
+  command = "echo 'No build required - static site'"
+
+# Headers para optimización
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Cache de assets estáticos (1 año)
+[[headers]]
+  for = "/imgs/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Cache del HTML (1 hora - para poder actualizar contenido)
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+# Redirects (si usas www)
+[[redirects]]
+  from = "https://www.bypalomacastro.netlify.app/*"
+  to = "https://bypalomacastro.netlify.app/:splat"
+  status = 301
+  force = true
+
+# Compresión automática (Netlify lo hace por defecto, pero lo especificamos)
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Encoding = "gzip"
+
+# Preload de recursos críticos
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Link = '''
+    </styles.css>; rel=preload; as=style,
+    </script.js>; rel=preload; as=script,
+    <https://fonts.googleapis.com>; rel=preconnect,
+    <https://wa.me>; rel=preconnect
+    '''
