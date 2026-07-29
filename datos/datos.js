@@ -166,7 +166,13 @@ function setup() {
 
   // back
   const back = document.getElementById("backBtn");
-  if (back) back.addEventListener("click", () => history.back());
+  if (back) {
+    back.addEventListener("click", (e) => {
+      e.preventDefault();
+      // Use assign so it behaves like a direct navigation to the root index
+      window.location.assign("/");
+    });
+  }
 
   // paid / whatsapp
   const paid = document.getElementById("paidBtn");
